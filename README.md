@@ -1,4 +1,3 @@
-﻿# Pocket Slide Privacy Policy
+# Picture Slider Puzzle Game — Privacy Policy
 
-Public hosting page for the Privacy Policy of **Pocket Slide: Retro Puzzle** (com.smartsolutionslab.pocketslide).
-
+Public hosting page for the Privacy Policy of **Picture Slider Puzzle Game** (`com.smartsolutionslab.pocketslide`).
